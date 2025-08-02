@@ -1,0 +1,14 @@
+.nav-cart-count{
+    display: flex; 
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 22px;
+    margin-top: 20px;
+    margin-left: -239px;
+    border-radius: 11px;
+    font-size: 14px;
+    background: red;
+    color: white;
+ }
