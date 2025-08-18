@@ -27,3 +27,24 @@ pointer-events: none;
 cursor: pointer;
 border-radius: 40px;
 }
+@media (max-width:1050px){
+  .new-collections h1{
+    color: #171717;
+    font-size: 20px;  
+    font-weight: 600;
+  }
+  .collections{
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+    gap: 2px;
+ }
+}
+@media (max-width:900px){
+  .collections{
+    display: grid; 
+    grid-template-columns:1fr 1fr;
+    margin-top: 50px;
+    gap: 2px;
+ }
+}

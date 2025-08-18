@@ -31,3 +31,8 @@ margin: 120px 170px;
     color: #555;
     font-weight: 400;
  }
+ @media (max-width:600px){
+   .descriptionbox{
+      margin: 120px 70px;
+      }
+}

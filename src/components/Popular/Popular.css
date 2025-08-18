@@ -25,3 +25,37 @@
   pointer-events: none;
   border-radius: 40px;
 }
+@media (max-width:1050px){
+  .popular{
+  height: auto;
+  margin: auto;
+  }
+  .popular-item{
+   display: grid;
+   margin: auto;
+   grid-template-columns: 1fr 1fr;
+   gap: 5px;
+}
+.popular-item img{
+  border-radius: 40px;
+}
+}
+@media (max-width:900px){
+  .popular{
+    height: auto;
+    margin: auto;
+  }
+  .popular h1{
+    color: #171717;
+    font-size: 30px;  
+    font-weight: 600;
+  }
+  .popular-item{
+   display: grid;
+   grid-template-columns:1fr 1fr;
+   
+}
+.popular-item img{
+  border-radius: 40px;
+}
+}

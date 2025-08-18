@@ -61,3 +61,23 @@ cursor: pointer;
     font-size: 18px;
     font-weight: 500;
 }
+@media (max-width:900px){
+    .loginsignup-container{
+        width: 480px;
+        padding: 40px 40px;
+    
+    }
+    .loginsignup-container button{
+        width: 500px;
+    }
+}
+@media (max-width:600px){
+    .loginsignup-container{
+        width: 280px;
+        padding: 40px 40px;
+    
+    }
+    .loginsignup-container button{
+        width: 300px;
+    }
+}

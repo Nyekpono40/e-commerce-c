@@ -26,3 +26,33 @@
 .relatedproducts-item img{
     border-radius: 40px;
 }
+@media (max-width:1050px){
+    .relatedproducts{
+        display:none;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        height: auto;
+    }
+
+  }
+  @media (max-width:900px){
+    .relatedproducts{
+        display:none;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        height: auto;
+    }
+
+  }
+  @media (max-width:600px){
+    .relatedproducts{
+        display:none;
+        align-items: center;
+        gap: 5px;
+        height: auto;
+    }
+
+  }
+

@@ -43,3 +43,35 @@ font-weight: 600;
     border-radius:30px ;
 
 }
+@media (max-width:1050px){
+    .shopcategory-products{
+        margin-left: 110px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        row-gap: 30px;
+        column-gap: 10px;
+    }
+}
+@media (max-width:900px){
+    .shopcategory-indexsort{
+        margin: 0px 10px;
+    
+    }
+    .shopcategory-products{
+        margin-left: 99px;
+        display: grid;
+        grid-template-columns:1fr 1fr 1fr 1fr;
+        row-gap: 30px;
+        column-gap: 10px;
+    }
+}
+@media (max-width:600px){
+    .shopcategory-products{
+        margin-left: 45px;
+        display: grid;
+        grid-template-columns:1fr 1fr;
+        row-gap: 30px;
+        column-gap: 10px;
+    }
+    
+}

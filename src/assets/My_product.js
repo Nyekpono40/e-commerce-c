@@ -167,7 +167,7 @@ let My_product = [
     },
     {
         id: 16,
-        name: "classic blended suit with jacket",
+        name: "classic blended suit",
         category: "women",
         image: w4,
         new_price: 70.0,
