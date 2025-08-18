@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/e-commerce-c/static/css/main.aaa264b2.css",
-    "main.js": "/e-commerce-c/static/js/main.3aeaf940.js",
+    "main.css": "/e-commerce-c/static/css/main.e4113985.css",
+    "main.js": "/e-commerce-c/static/js/main.95255fd5.js",
     "static/js/453.68693753.chunk.js": "/e-commerce-c/static/js/453.68693753.chunk.js",
     "static/media/m11.jpg": "/e-commerce-c/static/media/m11.95a462c614097f39a2c4.jpg",
     "static/media/shopping_pic.jpg": "/e-commerce-c/static/media/shopping_pic.8fe5a7605bd1c8190c79.jpg",
@@ -64,12 +64,12 @@
     "static/media/arrow.svg": "/e-commerce-c/static/media/arrow.cf7c8cc52724652062ea909f1e1e2a48.svg",
     "static/media/dropdown.svg": "/e-commerce-c/static/media/dropdown.b3716d7c2c89f9d64b678d03524b9a08.svg",
     "static/media/arrow1.svg": "/e-commerce-c/static/media/arrow1.5248d16806a8a574dede33b460847cd9.svg",
-    "main.aaa264b2.css.map": "/e-commerce-c/static/css/main.aaa264b2.css.map",
-    "main.3aeaf940.js.map": "/e-commerce-c/static/js/main.3aeaf940.js.map",
+    "main.e4113985.css.map": "/e-commerce-c/static/css/main.e4113985.css.map",
+    "main.95255fd5.js.map": "/e-commerce-c/static/js/main.95255fd5.js.map",
     "453.68693753.chunk.js.map": "/e-commerce-c/static/js/453.68693753.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.aaa264b2.css",
-    "static/js/main.3aeaf940.js"
+    "static/css/main.e4113985.css",
+    "static/js/main.95255fd5.js"
   ]
 }
